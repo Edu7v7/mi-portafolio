@@ -54,7 +54,7 @@ export default function Home() {
             Transformando problemas complejos en soluciones tecnológicas elegantes, rápidas y escalables.
           </p>
           <a
-            href="/cv.pdf"
+            href="/public/cv_eduardo_quispe.pdf"
             download="CV_Ingeniero_Sistemas.pdf"
             className="inline-flex items-center gap-2 bg-gray-800 hover:bg-gray-700 text-white px-8 py-3 rounded-full font-medium transition-all hover:scale-105 mr-4"
           >
